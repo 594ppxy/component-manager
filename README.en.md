@@ -1,36 +1,17 @@
 # component-manager
 
-#### Description
-嘉立创EDA开源拓展插件，支持管理查看已有元件
+#### Introduction
 
-#### Software Architecture
-Software architecture description
+An open-source extension plugin for JLCPCB EDA (EasyEDA) that supports managing and viewing existing components.
 
-#### Installation
+#### Installation Guide
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1. Download the `.eext` file of the desired version from the `build/dist` directory.
+2. Open JLCPCB EDA (the web version is recommended, as it has specific adaptations for it).
+3. Go to Advanced -> Extension Manager -> Import.
 
-#### Instructions
+Note: You can also install it directly from within the Extension Manager (updates may be slower due to the review process).
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+#### Usage Instructions
 
-#### Contribution
-
-1.  Fork the repository
-2.  Create Feat_xxx branch
-3.  Commit your code
-4.  Create Pull Request
-
-
-#### Gitee Feature
-
-1.  You can use Readme\_XXX.md to support different languages, such as Readme\_en.md, Readme\_zh.md
-2.  Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3.  Explore open source project [https://gitee.com/explore](https://gitee.com/explore)
-4.  The most valuable open source project [GVP](https://gitee.com/gvp)
-5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+For detailed usage, please refer to the `README.md` file of the specific version.
